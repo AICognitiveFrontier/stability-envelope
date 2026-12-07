@@ -20,7 +20,7 @@ Additional Publications
 A structural correction to the transformer inference model.
 
 Citation:  
-Roy, B. (2026). A Stability Envelope Is All You Need: A structural correction to the transformer inference model (Version 5.0). Zenodo. https://doi.org/10.5281/zenodo.21745789
+Roy, B. (2026). A Stability Envelope Is All You Need: A structural correction to the transformer inference model (Version 6.0). Zenodo. https://doi.org/10.5281/zenodo.24916964
 
 2. Emergent Routing in LLMs: What J‑Space Actually Is
    
