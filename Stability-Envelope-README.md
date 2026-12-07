@@ -22,11 +22,11 @@ It establishes the structural correction to transformer inference and defines th
 
 ## Core Publications
 
-- **Roy, B. (2026). _A Stability Envelope Is All You Need: A Structural Correction to the Transformer Inference Model (Version 5.0)._ Zenodo.**  
+- **Roy, B. (2026). _A Stability Envelope Is All You Need: A Structural Correction to the Transformer Inference Model (Version 6.0)._ Zenodo.**  
   DOI: [https://doi.org/10.5281/zenodo.21745789](https://doi.org/10.5281/zenodo.21745789)
 
 - **Roy, B. (2026). _The Stability Envelope™: A Mechanism‑Agnostic, Systems‑Level Boundary for AI State Stability._ Zenodo.**  
-  DOI: [https://doi.org/10.5281/zenodo.21014049](https://doi.org/10.5281/zenodo.21014049)
+  DOI: [https://doi.org/10.5281/zenodo.24916964](https://doi.org/10.5281/zenodo.24916964)
 
 ---
 
