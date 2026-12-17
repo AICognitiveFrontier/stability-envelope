@@ -11,7 +11,7 @@ The paper *A Stability Envelope Is All You Need: A structural correction to the 
 
 **Stable Latent Propagation (SLP)** characterizes whether internal state remains coherent as one inference step conditions the next. The inference Stability Envelope™ defines the bounded region within which sequential state evolution remains stable. The object of analysis shifts from stability within or of a representation to **stability of the model's evolving internal state trajectory itself**.
 
-**Updated paper:** [Version 6, Zenodo record 24916964](https://<scrubbed-url-domain>/records/24916964).
+**Updated paper:** [Version 6, Zenodo record 24916964](https://zenodo.org/records/24916964).
 
 ## Four diagrams in Version 6
 
@@ -33,6 +33,6 @@ See [publications](publications/) for related research records and papers.
 
 ## Separate related technology: ClarityOS™
 
-ClarityOS™ is a related but distinct patent-pending cognitive governance architecture for agentic AI systems. Its dedicated repository and README are now located at [AICognitiveFrontier/clarity-os](https://<scrubbed-url-domain>/AICognitiveFrontier/clarity-os). ClarityOS material is not the homepage of this Stability Envelope™ research repository.
+ClarityOS™ is a related but distinct patent-pending cognitive governance architecture for agentic AI systems. Its dedicated repository and README are now located at [AICognitiveFrontier/clarity-os](https://AICognitiveFrontier/clarity-os). ClarityOS material is not the homepage of this Stability Envelope™ research repository.
 
 © 2026 Barbara Roy. The Stability Envelope™. All rights reserved.
