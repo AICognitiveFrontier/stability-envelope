@@ -33,6 +33,6 @@ See [publications](publications/) for related research records and papers.
 
 ## Separate related technology: ClarityOS™
 
-ClarityOS™ is a related but distinct patent-pending cognitive governance architecture for agentic AI systems. Its dedicated repository and README are now located at [AICognitiveFrontier/clarity-os](https://AICognitiveFrontier/clarity-os). ClarityOS material is not the homepage of this Stability Envelope™ research repository.
+ClarityOS™ is a related but distinct patent-pending cognitive governance architecture for agentic AI systems. Its dedicated repository and README are now located at [AICognitiveFrontier/clarity-os](https://github.com/AICognitiveFrontier/clarity-os). ClarityOS material is not the homepage of this Stability Envelope™ research repository.
 
 © 2026 Barbara Roy. The Stability Envelope™. All rights reserved.
