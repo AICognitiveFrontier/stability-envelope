@@ -1,34 +1,24 @@
-# Cognitive Architecture Diagrams — Edition 3
+# Stability Envelope™ Diagrams
 
-This folder contains the three canonical diagrams introduced in *The AI Cognitive Frontier* newsletter, Edition #3: **The Architecture of a Cognitive System**.
+**Original research and figures by Barbara Roy**  
+**Source:** *A Stability Envelope Is All You Need: A structural correction to the transformer inference model*, Version 6.  
+**Publication:** https://<scrubbed-url-domain>/records/24916964
 
-Each diagram formalizes a distinct aspect of the cognitive‑system framework.
-SEE NEWSLETTER: https://www.linkedin.com/pulse/architectureofacognitivesystem-diagrams-barbara-roy-ebfbc
----
+This directory is dedicated to diagrams illustrating the Stability Envelope™ research framework, inference stability, Stable Latent Propagation (SLP), and state-dynamic behavior.
 
-### 1. AI Industry Current Mental Model vs. Actual Cognitive Architecture
-Illustrates the gap between the industry’s prevailing “model‑centric” view and the actual layered architecture required for cognition.  
-Shows how reasoning emerges from structure, not from the model alone.
+## Four diagrams in Version 6
 
-### 2. Current AI Interventions Approach vs. Needed Cognitive Architecture Approach
-Maps where current interventions (alignment, safety, oversight) are misapplied to the model layer instead of the system layer.  
-Demonstrates how architectural coherence dissolves the need for external oversight.
+1. **Figure 1 — Progression of the Stability Object** (page 6): classical stability theory, learned latent dynamics, and the evolving internal state trajectory as the object of inference stability analysis. Supplied file: `Progression of the Stability Object DIAGRAM.png`.
+2. **Figure 2 — Fixed Weights and the Inference Stability Asymmetry** (page 8): fixed weights and the distinction between assumed stable inference and trajectory sensitivity to perturbations. Supplied file: `Fixed Weights and the Inference Stability Asymmetry DIAGRAM.png`.
+3. **Figure 3 — Stable Latent Propagation Across Sequential Inference** (page 11): stable and fragile propagation, boundary exit, and unstable propagation. Supplied file: `Stable Latent Propagation Across Sequential Inference DIAGRAM.png`.
+4. **Figure 4 — State–Behavior Feedback Loop** (page 12): token flow, attention timing, interpretive state, and stability-envelope relationships. Supplied file: `State-Behavior Feedback Loop.png`.
 
-### 3. How the Cognitive Architecture Works
-Depicts the dynamic interaction among layers — knowledge substrate, semantic memory, constraint engine, evidence layer, governance layer, execution layer, and LLM interface.  
-Shows that these layers interact not because it’s elegant, but because a coherent system cannot function any other way.
+**Asset status:** This index records the four supplied PNG assets, but does not claim that the image binaries are present in this repository until their upload has been verified. The authoritative diagrams are embedded in the [Version 6 paper](https://<scrubbed-url-domain>/records/24916964).
 
----
+For the Version 6 update explanation, see [the publication update record](../publications/Stability-Envelope-Inference-v6-update.md).
 
-### Purpose
-These diagrams serve as **reference artifacts** for the Clarity OS and Stability Envelope research tracks.  
-They define the architecture’s visual grammar and establish a canonical baseline for future editions and technical documentation.
+## Separate cognitive architecture diagram catalog
 
----
+The earlier *The AI Cognitive Frontier*, Edition #3 cognitive architecture diagram catalog has been relocated to [ClarityOS™ diagrams](https://<scrubbed-url-domain>/AICognitiveFrontier/clarity-os/tree/main/diagrams). Its prior version remains in this repository's Git history.
 
-### Citation
-If referencing these diagrams, cite as:
-
-> Roy, B. (2026). *The Architecture of a Cognitive System.* The AI Cognitive Frontier, Edition #3.  
-> GitHub Repository: AICognitiveFrontier/stability‑envelope (Architecture‑Diagrams branch)
-
+© 2026 Barbara Roy. The Stability Envelope™. All rights reserved.
